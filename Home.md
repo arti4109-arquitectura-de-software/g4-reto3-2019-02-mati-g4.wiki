@@ -37,5 +37,9 @@ Se crean 4 servicios de autenticación los cuales son:
 
 La idea es poder poner en funcionamiento estos servicios , ir agregando de 1 en 1 , hasta tenerlos todos funcionando empezando con el sitio sin ningún servicio.
 
+### Resultado
+
+El tiempo  en el que se puede agregar un nueva forma de autenticación ,es la forma en que se demore configurar el Json que no toma mas de 5 minutos , luego de haber generado pruebas y validaciones necesarias sobre el nuevo servicio, si tiene fallas es muy facil de ajustar sin necesidad de generar un despleigue nuevo en la aplicación si no unicamente en el servicio agregado , al igual para hacer mantenimiento a los servicios que ya se encuentran funcionando.
+
 
  
