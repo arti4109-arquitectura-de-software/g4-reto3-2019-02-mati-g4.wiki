@@ -111,6 +111,7 @@ Los servidores en los que se piensan generar las pruebas son los siguientes.
 
 Generar una conexión básica a servidor HL7 Versión 2 y Versión 3 especificada anteriormente , traer el dato del primer cliente que se encuentre , para esto se hizo un estudio y se apoyo en la librería  https://github.com/FirelyTeam/fhir-net-api y revisar si es lo suficiente para poder ser totalmente interoperable.
 
+![](https://github.com/arti4109-arquitectura-de-software/g4-reto3-2019-02-mati-g4/blob/master/Images/emr-hl7-integration-diagram.png)
 
 ### Resultado
 
@@ -120,7 +121,7 @@ Revisar como es posible manejar el tema de los canónicos de los servidores HL7 
 
 También el tema de autenticación con los servidores es un tema que falta revisar y diseñar ya que también las fallas fueron muy grandes en este ámbito y toca revisar la arquitectura para revisar esa autorización.
 
-Falta aun mas investigación y revisión para poder ajustar todo lo que la norma ,pero es un buen inicio para poder continuar con la adecuación del diseño
+Falta aun mas investigación y revisión para poder ajustar todo lo que la norma ,pero es un buen inicio para poder continuar con la adecuación del diseño.
 
 
 
